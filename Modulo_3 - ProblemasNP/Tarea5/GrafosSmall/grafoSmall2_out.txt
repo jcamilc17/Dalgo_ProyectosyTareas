@@ -1,0 +1,3 @@
+Vertices: [1, 2, 3, 4]
+Tamanio: 4
+Tiempo: 3 ms
